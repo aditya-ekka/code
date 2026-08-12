@@ -1,2 +1,0 @@
-hello world
- This line has been appended by redirection
